@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Grama Waste Tracker</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="report_waste">Report Waste</string>
+    <string name="instruction_double_tap">Double tap to locate issue</string>
+    <string name="btn_stop_tracking">Stop Tracking</string>
+    <string name="btn_track_vehicle">Track Vehicle</string>
+    <string name="report_waste_confirm_title">Report Waste</string>
+    <string name="report_waste_confirm_message">Report waste at this location?</string>
+    <string name="report_action">Report</string>
+    <string name="cancel_action">Cancel</string>
+    <string name="report_status_title">Report Status</string>
+    <string name="mark_cleaned_message">Mark this waste as cleaned?</string>
+    <string name="mark_cleaned_action">Mark Cleaned</string>
+    <string name="keep_pending_action">Keep Pending</string>
+    <string name="waste_reported_toast">Waste reported!</string>
+    <string name="vehicle_title">Municipal Vehicle</string>
+    <string name="report_tap_instruction">Double tap on map to report waste at that location</string>
+    <string name="vehicle_en_route">Van is en route to Report #%1$d</string>
+    <string name="vehicle_cleaning">Van is cleaning waste at Report #%1$d</string>
+    <string name="vehicle_idle">Van is idle, waiting for reports</string>
+</resources>

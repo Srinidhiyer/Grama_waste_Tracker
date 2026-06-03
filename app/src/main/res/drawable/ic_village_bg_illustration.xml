@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="640dp"
+    android:viewportWidth="360"
+    android:viewportHeight="640">
+    <!-- Bright Sky -->
+    <path
+        android:fillColor="#B3E5FC"
+        android:pathData="M0,0h360v640h-360z" />
+    <!-- Sun -->
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M312,82m-34,0a34,34 0,1 1,68 0a34,34 0,1 1,-68 0" />
+    <!-- Hills -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M0,450 Q90,380 180,450 T360,450 V640 H0 Z" />
+    <!-- Green Grass -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M0,520 Q120,460 240,520 T360,520 V640 H0 Z" />
+    <!-- Houses -->
+    <path android:fillColor="#FFB74D" android:pathData="M40,500 h50 v50 h-50 z" />
+    <path android:fillColor="#D84315" android:pathData="M35,500 l30,-25 l30,25 z" />
+
+    <!-- Recycling Bin (Waste Management Element) -->
+    <path android:fillColor="#1E88E5" android:pathData="M160,560 h25 v30 h-25 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M165,565 h15 v3 h-15 z M165,572 h15 v3 h-15 z M165,579 h15 v3 h-15 z" />
+    <path android:fillColor="#1565C0" android:pathData="M158,555 h29 v5 h-29 z" />
+
+    <!-- Trees -->
+    <path android:fillColor="#2E7D32" android:pathData="M260,530 a25,25 0,1 1,50 0 a25,25 0,1 1,-50 0" />
+    <path android:fillColor="#5D4037" android:pathData="M282,530 h6 v30 h-6 z" />
+</vector>

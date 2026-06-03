@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Main Body / Bed -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M7,10h10v11c0,0.55 -0.45,1 -1,1H8c-0.55,0 -1,-0.45 -1,-1V10z" />
+    <!-- Cab -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M7,3c0,-0.55 0.45,-1 1,-1h8c0.55,0 1,0.45 1,1v7H7V3z" />
+    <!-- Windshield -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M8,3.5h8v3H8z" />
+    <!-- Side Mirrors -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M6,5h1v2H6z M17,5h1v2h-1z" />
+    <!-- Some waste items (represented as small squares/paths since circle is not supported) -->
+    <path
+        android:fillColor="#4E342E"
+        android:pathData="M10,13h2v2h-2z" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M14,16h2v2h-2z" />
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M11,18h2v2h-2z" />
+</vector>
